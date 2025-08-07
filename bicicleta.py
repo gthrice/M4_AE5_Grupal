@@ -13,9 +13,9 @@ class Bicicleta:
 
     def cambiar_disponibilidad(self, disponible):
         self.disponible = disponible
+        return self
 
-    # --- Métodos de Clase para gestionar el inventario ---
-    
+
     @classmethod
     def registrar(cls, tipo, precio_por_hora):
         id_bici = len(cls._inventario) + 1
