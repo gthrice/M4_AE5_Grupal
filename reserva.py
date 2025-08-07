@@ -9,11 +9,7 @@ class Reserva:
 
     def __str__(self):
         return f"ID Reserva: {self.id_reserva}, ID Bicicleta: {self.id_bicicleta}, Fecha Inicio: {self.fecha_inicio}, Fecha Fin: {self.fecha_fin}, RUT Usuario: {self.rut_usuario}" 
-    def registrar_reserva(self):
-        reservas = [] # Lista para almacenar las reservas
-        reserva_nueva = Reserva(self.id_reserva, self.id_bicicleta, self.fecha_inicio, self.fecha_fin,self.rut_usuario)
-        reservas.append(reserva_nueva)
-        return reservas
+
     def mostrar_reservas(self, reservas):
         for res in reservas:
             print(res)
